@@ -3,3 +3,6 @@ Zainstaluj też pliki wersji na github.
 Najpierw odpalcie pliki [TaskbarXI.exe](https://github.com/adamus568/Aos-30/blob/main/TaskbarXI.exe) i [TaskbarXIMFCGUI.exe](https://github.com/adamus568/Aos-30/blob/main/TaskbarXIMFCGUI.exe)
 i zaznaczcie te opcje
 ![image](https://user-images.githubusercontent.com/105557997/207656016-76852ba7-bd1e-4630-8b34-19c8fef465ba.png)
+jak to zrobicie to pojawi się tam taki pasek
+![image](https://user-images.githubusercontent.com/105557997/207656281-27b85ef4-02f9-4366-bb65-af64958895b5.png)
+
